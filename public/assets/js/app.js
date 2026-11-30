@@ -1,4 +1,4 @@
-/* ============================================================
+﻿/* ============================================================
    Happy Birthday, Ira — interactions
    ============================================================ */
 (() => {
@@ -315,7 +315,7 @@
     setTimeout(openEnvelope, reduceMotion ? 0 : 650);
   });
 
-  /* ---------------- pet the pug ---------------- */
+  /* ---------------- pet Charlie ---------------- */
   const petBtn = $("#petBtn");
   const pugImg = $("#pugImg");
   const pugHeart = $("#pugHeart");
@@ -328,15 +328,15 @@
   const PET_TARGET = 10;
   const PET_LINES = [
     "Привет, Ира!",
-    "Мопс доволен 🐾",
+    "Чарли доволен 🐾",
     "Уф, ещё!",
     "Так, ещё разок…",
     "Ты — лучшая!",
-    "Мопс мурлычет (да, мопсы умеют)",
+    "Чарли урчит (да, бульдоги умеют)",
     "Это официально: ты хороший человек",
     "Счастье загружается…",
     "Почти максимум!",
-    "Мопс в восторге! 🎉",
+    "Чарли в восторге! 🎉",
   ];
 
   let pugTimeout;
@@ -363,16 +363,16 @@
     }, 600);
 
     if (shown >= PET_TARGET) {
-      petHint.textContent = "Всё, мопс счастлив. Теперь твоя очередь.";
+      petHint.textContent = "Всё, Чарли счастлив. Теперь твоя очередь.";
       if (!petPug.done) {
         petPug.done = true;
         burst(window.innerWidth / 2, window.innerHeight / 2, 60);
         sound.sparkle();
-        toast("Мопс счастлив, а значит и день удался 🐾");
+        toast("Чарли счастлив, а значит и день удался 🐾");
       }
     } else {
       petHint.textContent =
-        shown >= 6 ? "Ещё немного — и мопс будет совсем доволен." : "Мопс ждёт ещё. Он не против.";
+        shown >= 6 ? "Ещё немного — и Чарли будет совсем доволен." : "Чарли ждёт ещё. Он не против.";
     }
   };
 
@@ -387,7 +387,7 @@
   if (pugImg) {
     pugImg.tabIndex = 0;
     pugImg.setAttribute("role", "button");
-    pugImg.setAttribute("aria-label", "Погладить мопса");
+    pugImg.setAttribute("aria-label", "Погладить Чарли");
   }
 
   /* ---------------- cake ---------------- */
@@ -455,7 +455,7 @@
         burst(window.innerWidth / 2, window.innerHeight * 0.55, 90);
         confettiRain(40);
         sound.sparkle();
-        toast("Желание принято ✨ мопсы подтвердили");
+        toast("Желание принято ✨ Чарли подтвердил");
       }, 250);
     }
   }
@@ -471,7 +471,7 @@
       burst(window.innerWidth / 2, window.innerHeight * 0.55, 90);
       confettiRain(40);
       sound.sparkle();
-      toast("Желание принято ✨ мопсы подтвердили");
+      toast("Желание принято ✨ Чарли подтвердил");
     }, left.length * 220 + 120);
   });
 
@@ -489,7 +489,7 @@
   $("#shareBtn")?.addEventListener("click", async (e) => {
     const shareData = {
       title: "С днём рождения, Ира! 🐾",
-      text: "Открытка с поздравлениями — с любовью, тортом и мопсами.",
+      text: "Открытка с поздравлениями — с любовью, тортом и Чарли.",
       url: location.href,
     };
     try {
@@ -520,7 +520,7 @@
       burst(window.innerWidth / 2, window.innerHeight - 80, 120, 1.2);
       confettiRain(80);
       sound.sparkle();
-      toast("Ты нашла секрет. Мопсы одобряют 🐾✨");
+      toast("Ты нашла секрет. Чарли одобряет 🐾✨");
     }
   });
 

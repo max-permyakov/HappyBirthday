@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 620" role="img" aria-label="Чёрно-белый французский бульдог Чарли в праздничной короне">
+  <defs>
+    <radialGradient id="disc" cx="50%" cy="42%" r="64%">
+      <stop offset="0" stop-color="#ffefe4" />
+      <stop offset="1" stop-color="#ffd4bf" />
+    </radialGradient>
+    <linearGradient id="crownGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd884" />
+      <stop offset="1" stop-color="#e0a03a" />
+    </linearGradient>
+  </defs>
+
+  <circle cx="280" cy="298" r="256" fill="url(#disc)" />
+
+  <!-- confetti -->
+  <g opacity=".9">
+    <path d="M76 156 q10 -14 20 0 q-10 16 -20 0" fill="#e9695b" />
+    <path d="M474 214 q8 -12 16 0 q-8 13 -16 0" fill="#8fa88b" />
+    <path d="M118 402 q8 -12 16 0 q-8 13 -16 0" fill="#e5a83b" />
+    <rect x="452" y="386" width="20" height="11" rx="5.5" fill="#e9695b" transform="rotate(-20 462 391)" />
+    <rect x="66" y="284" width="18" height="10" rx="5" fill="#8fa88b" transform="rotate(24 75 289)" />
+    <circle cx="460" cy="98" r="8" fill="#e5a83b" />
+    <circle cx="56" cy="352" r="7" fill="#e9695b" />
+    <circle cx="372" cy="58" r="6" fill="#8fa88b" />
+    <circle cx="166" cy="66" r="6" fill="#e9695b" />
+    <circle cx="502" cy="300" r="5" fill="#e9695b" />
+    <circle cx="44" cy="232" r="5" fill="#8fa88b" />
+  </g>
+
+  <!-- flowers around -->
+  <g>
+    <g transform="translate(78 214)">
+      <circle r="22" fill="#e9695b" />
+      <circle r="9" fill="#ffe0a8" />
+    </g>
+    <g transform="translate(482 316)">
+      <circle r="18" fill="#f5a08e" />
+      <circle r="7.5" fill="#fff3d6" />
+    </g>
+    <g transform="translate(120 470)">
+      <circle r="15" fill="#e5a83b" />
+      <circle r="6" fill="#fff3d6" />
+    </g>
+  </g>
+
+  <!-- back paws -->
+  <g fill="#fdf8f2" stroke="#241f1d" stroke-width="8">
+    <ellipse cx="192" cy="512" rx="54" ry="36" />
+    <ellipse cx="368" cy="512" rx="54" ry="36" />
+  </g>
+  <g stroke="#241f1d" stroke-width="4.5" stroke-linecap="round">
+    <path d="M174 500 v-13 M192 497 v-15 M210 500 v-13" />
+    <path d="M350 500 v-13 M368 497 v-15 M386 500 v-13" />
+  </g>
+
+  <!-- torso -->
+  <path d="M280 330 c-78 0 -124 56 -124 124 v38 q0 28 28 28 h192 q28 0 28 -28 v-38 c0 -68 -46 -124 -124 -124 Z"
+        fill="#3b3532" stroke="#241f1d" stroke-width="8" stroke-linejoin="round" />
+
+  <!-- white chest -->
+  <path d="M280 352 c-44 0 -72 42 -72 96 c0 46 32 76 72 76 c40 0 72 -30 72 -76 c0 -54 -28 -96 -72 -96 Z"
+        fill="#fdf8f2" stroke="#241f1d" stroke-width="7" stroke-linejoin="round" />
+
+  <!-- front paws -->
+  <g fill="#fdf8f2" stroke="#241f1d" stroke-width="7">
+    <ellipse cx="216" cy="512" rx="44" ry="27" />
+    <ellipse cx="344" cy="512" rx="44" ry="27" />
+  </g>
+  <g stroke="#241f1d" stroke-width="4.5" stroke-linecap="round">
+    <path d="M199 501 v-13 M216 498 v-15 M233 501 v-13" />
+    <path d="M327 501 v-13 M344 498 v-15 M361 501 v-13" />
+  </g>
+
+  <!-- neckerchief -->
+  <path d="M198 396 q82 44 164 0 l-16 18 q-66 40 -132 0 Z" fill="#d1473d" stroke="#241f1d" stroke-width="7" stroke-linejoin="round" />
+  <path d="M280 424 l-30 50 q30 18 60 0 Z" fill="#c33e35" stroke="#241f1d" stroke-width="7" stroke-linejoin="round" />
+  <circle cx="280" cy="424" r="12" fill="#e5a83b" stroke="#241f1d" stroke-width="6" />
+
+  <!-- head group -->
+  <g>
+    <!-- bat ears -->
+    <g transform="translate(180 150)">
+      <ellipse rx="32" ry="62" transform="rotate(-20)" fill="#3b3532" stroke="#241f1d" stroke-width="8" />
+      <ellipse rx="18" ry="46" transform="rotate(-20)" fill="#d9a89c" />
+    </g>
+    <g transform="translate(380 150)">
+      <ellipse rx="32" ry="62" transform="rotate(20)" fill="#3b3532" stroke="#241f1d" stroke-width="8" />
+      <ellipse rx="18" ry="46" transform="rotate(20)" fill="#d9a89c" />
+    </g>
+
+    <path d="M280 122 C356 122 402 166 402 234 C402 306 356 350 280 350 C204 350 158 306 158 234 C158 166 204 122 280 122 Z"
+          fill="#3b3532" stroke="#241f1d" stroke-width="8" />
+
+    <!-- white blaze -->
+    <path d="M280 120 C294 138 298 168 293 194 L267 194 C262 168 266 138 280 120 Z" fill="#fdf8f2" />
+
+    <!-- white eye patches -->
+    <ellipse cx="232" cy="212" rx="29" ry="31" fill="#fdf8f2" />
+    <ellipse cx="328" cy="212" rx="29" ry="31" fill="#fdf8f2" />
+
+    <!-- eyes -->
+    <g fill="#171311">
+      <circle cx="232" cy="212" r="16" />
+      <circle cx="328" cy="212" r="16" />
+    </g>
+    <circle cx="237" cy="206" r="5" fill="#fffdf9" />
+    <circle cx="333" cy="206" r="5" fill="#fffdf9" />
+
+    <!-- muzzle -->
+    <path d="M280 250 C326 250 366 274 366 312 C366 346 326 366 280 366 C234 366 194 346 194 312 C194 274 234 250 280 250 Z"
+          fill="#fdf8f2" stroke="#241f1d" stroke-width="7" />
+
+    <!-- jowls -->
+    <path d="M280 312 q-22 26 -52 12 M280 312 q22 26 52 12" fill="none" stroke="#241f1d" stroke-width="6" stroke-linecap="round" />
+
+    <!-- nose -->
+    <path d="M254 278 C265 267 295 267 306 278 C306 298 293 312 280 312 C267 312 254 298 254 278 Z" fill="#1a1514" />
+
+    <!-- tongue -->
+    <path d="M267 326 C267 348 293 348 293 326 Z" fill="#ef8f8a" stroke="#241f1d" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- blush -->
+    <ellipse cx="204" cy="304" rx="14" ry="9" fill="#e9927f" opacity=".42" />
+    <ellipse cx="356" cy="304" rx="14" ry="9" fill="#e9927f" opacity=".42" />
+
+    <!-- crown -->
+    <g transform="translate(280 118)">
+      <path d="M-74 22 L-60 -50 L-23 -8 L0 -70 L23 -8 L60 -50 L74 22 Z" fill="url(#crownGold)" stroke="#241f1d" stroke-width="8" stroke-linejoin="round" />
+      <rect x="-76" y="20" width="152" height="27" rx="12" fill="#ffd884" stroke="#241f1d" stroke-width="8" />
+      <g fill="#e9695b" stroke="#241f1d" stroke-width="4">
+        <circle cx="-31" cy="34" r="8" />
+        <circle cx="0" cy="34" r="9" />
+        <circle cx="31" cy="34" r="8" />
+      </g>
+      <circle cx="0" cy="-76" r="10" fill="#fff7ee" stroke="#241f1d" stroke-width="5" />
+    </g>
+  </g>
+</svg>

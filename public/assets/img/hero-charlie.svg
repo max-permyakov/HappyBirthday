@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 660" role="img" aria-label="Чёрно-белый французский бульдог Чарли в праздничном колпаке у торта">
+  <defs>
+    <radialGradient id="balloon" cx="35%" cy="30%" r="70%">
+      <stop offset="0" stop-color="#ffa48f" />
+      <stop offset="1" stop-color="#dc5c50" />
+    </radialGradient>
+    <linearGradient id="cakeBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8c2a8" />
+      <stop offset="1" stop-color="#e88f75" />
+    </linearGradient>
+    <linearGradient id="frosting" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffaf3" />
+      <stop offset="1" stop-color="#ffe4d0" />
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="320" cy="624" rx="240" ry="24" fill="#eccfb6" opacity=".5" />
+
+  <!-- bunting -->
+  <g>
+    <path d="M26 96 C 180 26 460 24 614 84" fill="none" stroke="#3a2f2b" stroke-width="4" stroke-linecap="round" />
+    <g stroke="#3a2f2b" stroke-width="5" stroke-linejoin="round">
+      <path d="M92 62 l34 -9 l-7 45 z" fill="#e9695b" />
+      <path d="M172 43 l36 -5 l-9 45 z" fill="#8fa88b" />
+      <path d="M256 33 l36 -2 l-9 47 z" fill="#e5a83b" />
+      <path d="M340 32 l36 3 l-7 47 z" fill="#e9695b" />
+      <path d="M424 40 l36 7 l-5 45 z" fill="#8fa88b" />
+      <path d="M506 56 l34 11 l-2 43 z" fill="#e5a83b" />
+    </g>
+  </g>
+
+  <!-- confetti -->
+  <g opacity=".85">
+    <rect x="404" y="150" width="18" height="10" rx="5" fill="#8fa88b" transform="rotate(18 413 155)" />
+    <rect x="112" y="452" width="15" height="8" rx="4" fill="#f5a08e" transform="rotate(32 119 456)" />
+    <circle cx="52" cy="300" r="6" fill="#e9695b" />
+    <circle cx="600" cy="330" r="7" fill="#e5a83b" />
+    <circle cx="146" cy="196" r="5" fill="#8fa88b" />
+    <circle cx="470" cy="120" r="6" fill="#e9695b" />
+    <circle cx="256" cy="118" r="4.5" fill="#e5a83b" />
+    <circle cx="560" cy="470" r="5" fill="#e9695b" />
+  </g>
+
+  <!-- balloon -->
+  <g>
+    <path d="M88 186 C 74 244 100 286 82 340" stroke="#c9a98f" stroke-width="3" fill="none" stroke-linecap="round" />
+    <ellipse cx="88" cy="146" rx="42" ry="48" fill="url(#balloon)" />
+    <path d="M76 190 l12 16 12 -16 z" fill="#dc5c50" />
+    <ellipse cx="73" cy="130" rx="11" ry="15" fill="#fff0e8" opacity=".45" transform="rotate(-20 73 130)" />
+  </g>
+
+  <!-- ================= CHARLIE ================= -->
+  <ellipse cx="196" cy="588" rx="132" ry="18" fill="#e4cdb7" opacity=".7" />
+  <g transform="translate(196 320) scale(0.82)">
+    <!-- tail -->
+    <path d="M126 246 C158 240 164 216 148 206 C137 199 127 205 128 216 Z" fill="#3b3532" stroke="#241f1d" stroke-width="7" stroke-linejoin="round" />
+
+    <!-- back paws -->
+    <g fill="#fdf8f2" stroke="#241f1d" stroke-width="7">
+      <ellipse cx="-88" cy="318" rx="48" ry="28" />
+      <ellipse cx="88" cy="318" rx="48" ry="28" />
+    </g>
+    <g stroke="#241f1d" stroke-width="4.5" stroke-linecap="round">
+      <path d="M-105 309 v-11 M-88 306 v-13 M-71 309 v-11" />
+      <path d="M71 309 v-11 M88 306 v-13 M105 309 v-11" />
+    </g>
+
+    <!-- torso -->
+    <path d="M0 92 C-86 92 -130 154 -130 224 L-130 292 Q-130 324 -98 324 L98 324 Q130 324 130 292 L130 224 C130 154 86 92 0 92 Z"
+          fill="#3b3532" stroke="#241f1d" stroke-width="8" stroke-linejoin="round" />
+
+    <!-- white chest -->
+    <path d="M0 112 C-46 112 -76 156 -76 212 C-76 260 -42 292 0 292 C42 292 76 260 76 212 C76 156 46 112 0 112 Z"
+          fill="#fdf8f2" stroke="#241f1d" stroke-width="7" stroke-linejoin="round" />
+
+    <!-- front paws -->
+    <g fill="#fdf8f2" stroke="#241f1d" stroke-width="7">
+      <ellipse cx="-46" cy="286" rx="38" ry="26" />
+      <ellipse cx="46" cy="286" rx="38" ry="26" />
+    </g>
+    <g stroke="#241f1d" stroke-width="4.5" stroke-linecap="round">
+      <path d="M-60 277 v-11 M-46 274 v-13 M-32 277 v-11" />
+      <path d="M32 277 v-11 M46 274 v-13 M60 277 v-11" />
+    </g>
+
+    <!-- collar -->
+    <path d="M-96 116 Q0 154 96 116 L92 142 Q0 180 -92 142 Z" fill="#d8544b" stroke="#241f1d" stroke-width="7" stroke-linejoin="round" />
+    <circle cx="0" cy="162" r="13" fill="#e5a83b" stroke="#241f1d" stroke-width="6" />
+    <circle cx="0" cy="162" r="4.5" fill="#fff3d6" />
+
+    <!-- bat ears -->
+    <g fill="#3b3532" stroke="#241f1d" stroke-width="8" stroke-linejoin="round">
+      <path d="M-30 -78 C-74 -96 -116 -142 -114 -172 C-113 -196 -86 -200 -70 -184 C-48 -160 -32 -122 -22 -94 Z" />
+      <path d="M30 -78 C74 -96 116 -142 114 -172 C113 -196 86 -200 70 -184 C48 -160 32 -122 22 -94 Z" />
+    </g>
+    <g fill="#d9a89c">
+      <path d="M-32 -84 C-68 -100 -102 -138 -101 -162 C-100 -176 -86 -178 -76 -166 C-58 -144 -44 -114 -34 -94 Z" />
+      <path d="M32 -84 C68 -100 102 -138 101 -162 C100 -176 86 -178 76 -166 C58 -144 44 -114 34 -94 Z" />
+    </g>
+
+    <!-- head -->
+    <path d="M0 -112 C76 -112 122 -68 122 0 C122 72 76 116 0 116 C-76 116 -122 72 -122 0 C-122 -68 -76 -112 0 -112 Z"
+          fill="#3b3532" stroke="#241f1d" stroke-width="8" />
+
+    <!-- white blaze -->
+    <path d="M0 -114 C14 -96 18 -66 13 -40 L-13 -40 C-18 -66 -14 -96 0 -114 Z" fill="#fdf8f2" />
+
+    <!-- white eye patches -->
+    <ellipse cx="-48" cy="-22" rx="29" ry="31" fill="#fdf8f2" />
+    <ellipse cx="48" cy="-22" rx="29" ry="31" fill="#fdf8f2" />
+
+    <!-- eyes -->
+    <g fill="#171311">
+      <circle cx="-48" cy="-22" r="16" />
+      <circle cx="48" cy="-22" r="16" />
+    </g>
+    <circle cx="-43" cy="-28" r="5" fill="#fffdf9" />
+    <circle cx="53" cy="-28" r="5" fill="#fffdf9" />
+
+    <!-- muzzle -->
+    <path d="M0 20 C50 20 92 44 92 82 C92 116 52 136 0 136 C-52 136 -92 116 -92 82 C-92 44 -50 20 0 20 Z"
+          fill="#fdf8f2" stroke="#241f1d" stroke-width="7" />
+
+    <!-- jowls -->
+    <path d="M0 80 q-22 26 -52 12 M0 80 q22 26 52 12" fill="none" stroke="#241f1d" stroke-width="6" stroke-linecap="round" />
+
+    <!-- nose -->
+    <path d="M-26 46 C-15 35 15 35 26 46 C26 66 13 80 0 80 C-13 80 -26 66 -26 46 Z" fill="#1a1514" />
+
+    <!-- tongue -->
+    <path d="M-13 94 C-13 116 13 116 13 94 Z" fill="#ef8f8a" stroke="#241f1d" stroke-width="5" stroke-linejoin="round" />
+
+    <!-- blush -->
+    <ellipse cx="-76" cy="72" rx="12" ry="8" fill="#e9927f" opacity=".4" />
+    <ellipse cx="76" cy="72" rx="12" ry="8" fill="#e9927f" opacity=".4" />
+
+    <!-- party hat, tilted between the ears -->
+    <g transform="translate(-14 -122) rotate(-10)">
+      <path d="M-44 6 L0 -72 L44 6 Z" fill="#e9695b" stroke="#241f1d" stroke-width="7" stroke-linejoin="round" />
+      <path d="M-32 -10 L16 -10 M-22 -32 L26 -32" stroke="#fff7ee" stroke-width="8" stroke-linecap="round" />
+      <circle cx="0" cy="-76" r="12" fill="#fff7ee" stroke="#241f1d" stroke-width="6" />
+      <rect x="-50" y="-2" width="100" height="15" rx="7.5" fill="#ffd7b8" stroke="#241f1d" stroke-width="6" />
+    </g>
+  </g>
+
+  <!-- paw resting on the plate -->
+  <g transform="rotate(-8 306 552)">
+    <ellipse cx="306" cy="552" rx="30" ry="20" fill="#fdf8f2" stroke="#241f1d" stroke-width="6" />
+    <g stroke="#241f1d" stroke-width="4" stroke-linecap="round">
+      <path d="M293 543 v-9 M306 540 v-11 M319 543 v-9" />
+    </g>
+  </g>
+
+  <!-- ================= CAKE ================= -->
+  <g transform="translate(420 86) scale(0.86)">
+    <ellipse cx="0" cy="614" rx="178" ry="23" fill="#e4cdb7" />
+    <ellipse cx="0" cy="606" rx="178" ry="23" fill="#f6e6d6" stroke="#3a2f2b" stroke-width="6" />
+
+    <!-- bottom tier -->
+    <path d="M-132 486 h264 v108 q0 20 -20 20 H-112 q-20 0 -20 -20 Z"
+          fill="url(#cakeBody)" stroke="#3a2f2b" stroke-width="7" stroke-linejoin="round" />
+    <path d="M-132 532 h264" stroke="#d97f66" stroke-width="6" stroke-linecap="round" opacity=".5" />
+
+    <!-- drips -->
+    <path d="M-132 486 v16 q0 26 15 5 q9 -19 21 2 q9 21 21 0 q9 -21 21 0 q9 21 21 0 q9 -21 21 0 q9 21 21 0 q9 -21 21 2 q15 21 15 -5 v-16 Z"
+          fill="url(#frosting)" />
+    <path d="M-132 486 v16 q0 26 15 5 q9 -19 21 2 q9 21 21 0 q9 -21 21 0 q9 21 21 0 q9 -21 21 0 q9 21 21 0 q9 -21 21 2 q15 21 15 -5 v-16"
+          fill="none" stroke="#3a2f2b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse cy="486" rx="132" ry="20" fill="url(#frosting)" stroke="#3a2f2b" stroke-width="7" />
+
+    <!-- berries & crumbs -->
+    <g fill="#c9453f" stroke="#3a2f2b" stroke-width="5">
+      <circle cx="-66" cy="478" r="10" />
+      <circle cx="62" cy="474" r="11" />
+      <circle cx="2" cy="466" r="9" />
+    </g>
+    <g fill="#e5a83b">
+      <circle cx="-34" cy="500" r="5" />
+      <circle cx="36" cy="504" r="5" />
+      <circle cx="90" cy="518" r="5" />
+      <circle cx="-92" cy="530" r="5" />
+    </g>
+
+    <!-- candle -->
+    <g>
+      <rect x="-8" y="398" width="16" height="82" rx="6" fill="#fff7ee" stroke="#3a2f2b" stroke-width="5" />
+      <path d="M-8 414 l16 -12 M-8 438 l16 -12" stroke="#ef8f8a" stroke-width="7" stroke-linecap="round" />
+      <path d="M0 390 C -12 378 -10 358 0 350 C 10 360 12 378 0 390 Z" fill="#ffc94d" stroke="#3a2f2b" stroke-width="5" stroke-linejoin="round" />
+      <path d="M0 384 C -5 376 -4 366 0 362 C 4 368 5 376 0 384 Z" fill="#fff4c9" />
+    </g>
+  </g>
+</svg>
