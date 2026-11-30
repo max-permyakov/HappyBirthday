@@ -9,8 +9,11 @@
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   /* ---------------- Telegram WebApp ---------------- */
-  const tg = window.Telegram && window.Telegram.WebApp;
-  if (tg) {
+  // скрипт Telegram грузим не блокируя страницу: офлайн/в РФ он может не открыться,
+  // но открытка должна работать и без него
+  const initTelegram = () => {
+    const tg = window.Telegram && window.Telegram.WebApp;
+    if (!tg) return;
     try {
       tg.ready();
       tg.expand();
@@ -20,10 +23,18 @@
     } catch (_) {
       /* внутри обычного браузера просто игнорируем */
     }
-  }
+  };
+  const tgScript = document.createElement("script");
+  tgScript.src = "https://telegram.org/js/telegram-web-app.js";
+  tgScript.async = true;
+  tgScript.onload = initTelegram;
+  tgScript.onerror = () => {};
+  document.head.appendChild(tgScript);
+  initTelegram();
+
   const haptic = (style = "light") => {
     try {
-      tg?.HapticFeedback?.impactOccurred(style);
+      window.Telegram?.WebApp?.HapticFeedback?.impactOccurred(style);
     } catch (_) {}
   };
 
@@ -125,6 +136,12 @@
 
   /* ---------------- reveal on scroll ---------------- */
   const revealEls = $$("[data-reveal]");
+  // сразу показываем то, что уже в первом экране — без «серого» мерцания
+  const inViewport = (el) => {
+    const r = el.getBoundingClientRect();
+    return r.top < window.innerHeight * 0.92 && r.bottom > 0;
+  };
+  revealEls.filter(inViewport).forEach((el) => el.classList.add("is-visible"));
   if ("IntersectionObserver" in window && !reduceMotion) {
     const io = new IntersectionObserver(
       (entries) => {
