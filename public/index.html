@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#FFF6EC" />
+    <title>С днём рождения, Ира! 🐾</title>
+    <meta
+      name="description"
+      content="Открытка с поздравлениями для Иры — с любовью, тортом и мопсами."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="С днём рождения, Ира! 🐾" />
+    <meta
+      property="og:description"
+      content="Открытка с поздравлениями для Иры — с любовью, тортом и мопсами."
+    />
+    <meta property="og:locale" content="ru_RU" />
+    <meta name="color-scheme" content="light" />
+    <script>
+      // убираем мигание при открытии из Telegram (тёмный фон клиента)
+      document.documentElement.style.background = "#fff7ee";
+    </script>
+
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="./assets/fonts/unbounded-cyr.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./assets/fonts/nunito-cyr.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к поздравлению</a>
+
+    <canvas id="confetti" class="confetti" aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="blobs" aria-hidden="true">
+      <span class="blob blob--1"></span>
+      <span class="blob blob--2"></span>
+      <span class="blob blob--3"></span>
+    </div>
+
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="В начало">
+        <svg class="brand__paw" viewBox="0 0 32 32" aria-hidden="true">
+          <ellipse cx="9.4" cy="10.4" rx="3.1" ry="3.9" />
+          <ellipse cx="15.6" cy="6.9" rx="3.2" ry="4.2" />
+          <ellipse cx="22.2" cy="10" rx="3.1" ry="3.9" />
+          <path d="M16.1 13.2c4.6 0 8.4 3.7 8.4 8.3 0 3.6-2.7 5.5-6.2 5.5-1.1 0-1.9-.3-2.2-.3s-1.1.3-2.2.3c-3.5 0-6.2-1.9-6.2-5.5 0-4.6 3.8-8.3 8.4-8.3Z" />
+        </svg>
+        <span class="brand__text">Ира · <span class="brand__accent">с днём рождения</span></span>
+      </a>
+      <div class="topbar__actions">
+        <button class="icon-btn" id="soundToggle" type="button" aria-pressed="true" title="Звук">
+          <svg class="icon-btn__on" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 9h3.2L12 5.2v13.6L7.2 15H4z" />
+            <path class="stroke" d="M15.6 8.6a5 5 0 0 1 0 6.8M18.3 6a8.6 8.6 0 0 1 0 12" />
+          </svg>
+          <svg class="icon-btn__off" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 9h3.2L12 5.2v13.6L7.2 15H4z" />
+            <path class="stroke" d="m16 9.5 4.5 5M20.5 9.5 16 14.5" />
+          </svg>
+          <span class="sr-only">Включить или выключить звук</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ─────────────── HERO ─────────────── -->
+      <section class="hero" id="top">
+        <div class="hero__inner">
+          <div class="hero__copy">
+            <p class="eyebrow reveal" data-reveal>
+              <span class="eyebrow__dot"></span>
+              Сегодня особенный день
+            </p>
+
+            <h1 class="hero__title">
+              <span class="hero__line reveal" data-reveal>С днём</span>
+              <span class="hero__line reveal" data-reveal>рождения,</span>
+              <span class="hero__name reveal" data-reveal>
+                Ира
+                <svg class="swoosh" viewBox="0 0 300 34" aria-hidden="true" preserveAspectRatio="none">
+                  <path d="M6 22c48-14 108-18 176-13 35 2.5 76 8 112 15" />
+                </svg>
+              </span>
+            </h1>
+
+            <p class="hero__lead reveal" data-reveal>
+              Желаем тебе мопсиного счастья, мягких посадок и смеха до слёз.
+              А ещё — чтобы этот год был по-настоящему твоим.
+            </p>
+
+            <div class="hero__cta reveal" data-reveal>
+              <button class="btn btn--primary" type="button" data-open-card>
+                <span>Открыть открытку</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path class="stroke" d="M4 12h15m-6-6 6 6-6 6" /></svg>
+              </button>
+              <a class="btn btn--ghost" href="#wishes">
+                Читать пожелания
+              </a>
+            </div>
+          </div>
+
+          <div class="hero__art reveal" data-reveal>
+            <div class="hero__art-glow" aria-hidden="true"></div>
+            <img
+              class="hero__img"
+              src="./assets/img/hero-mops.svg"
+              alt="Два мопса в праздничных колпаках рядом с тортом"
+              width="1024"
+              height="1024"
+              fetchpriority="high"
+            />
+            <div class="sticker sticker--1" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path class="stroke" d="M12 20s-7-4.4-7-9.2A4.2 4.2 0 0 1 12 8a4.2 4.2 0 0 1 7 2.8C19 15.6 12 20 12 20Z" /></svg>
+              мопс-одобрено
+            </div>
+            <div class="sticker sticker--2" aria-hidden="true">100% нежность</div>
+            <div class="sticker sticker--3" aria-hidden="true">🐾</div>
+          </div>
+        </div>
+
+        <div class="hero__scroll" aria-hidden="true">
+          <span>листай вниз</span>
+          <svg viewBox="0 0 24 24"><path class="stroke" d="M12 4v15m-6-6 6 6 6-6" /></svg>
+        </div>
+      </section>
+
+      <!-- ─────────────── ОТКРЫТКА ─────────────── -->
+      <section class="section section--card" id="card" aria-labelledby="card-title">
+        <div class="wrap">
+          <div class="section__head">
+            <p class="kicker reveal" data-reveal>01 · открытка</p>
+            <h2 class="section__title reveal" data-reveal id="card-title">
+              Тут спрятано <em>главное</em>
+            </h2>
+            <p class="section__sub reveal" data-reveal>
+              Нажми на конверт — внутри слова, которые не поместились в сообщение.
+            </p>
+          </div>
+
+          <div class="envelope-stage reveal" data-reveal>
+            <button class="envelope" type="button" id="envelope" aria-expanded="false" aria-controls="letter">
+              <span class="envelope__back" aria-hidden="true"></span>
+              <span class="envelope__paper" aria-hidden="true">
+                <span class="envelope__paper-lines"></span>
+                <img src="./assets/img/pug-bouquet.svg" alt="" class="envelope__stamp" />
+              </span>
+              <span class="envelope__front" aria-hidden="true"></span>
+              <span class="envelope__flap" aria-hidden="true"></span>
+              <span class="envelope__seal" aria-hidden="true"></span>
+              <span class="envelope__paw" aria-hidden="true">
+                <svg viewBox="0 0 32 32">
+                  <ellipse cx="9.4" cy="10.4" rx="3.1" ry="3.9" />
+                  <ellipse cx="15.6" cy="6.9" rx="3.2" ry="4.2" />
+                  <ellipse cx="22.2" cy="10" rx="3.1" ry="3.9" />
+                  <path d="M16.1 13.2c4.6 0 8.4 3.7 8.4 8.3 0 3.6-2.7 5.5-6.2 5.5-1.1 0-1.9-.3-2.2-.3s-1.1.3-2.2.3c-3.5 0-6.2-1.9-6.2-5.5 0-4.6 3.8-8.3 8.4-8.3Z" />
+                </svg>
+              </span>
+              <span class="envelope__hint">нажми, чтобы открыть</span>
+              <span class="sr-only">Открыть открытку с поздравлением</span>
+            </button>
+
+            <article class="letter" id="letter" hidden>
+              <div class="letter__inner">
+                <p class="letter__hi">Ирочка, привет!</p>
+                <p class="letter__text">
+                  В этот день хочется сказать только одно: ты — человек, рядом с которым
+                  тепло. С тобой легко смеяться, молчать и придумывать всякие глупости.
+                </p>
+                <p class="letter__text">
+                  Пусть этот год будет добрым к тебе: щедрым на хорошие новости, лёгким
+                  на решения и богатым на людей, которые тебя ценят. И на мопсов, конечно.
+                </p>
+                <p class="letter__text">
+                  С днём рождения! Будь счастлива — громко, заметно и по-своему.
+                </p>
+                <p class="letter__sign">с любовью, все, кто тебя обожает</p>
+                <div class="letter__paws" aria-hidden="true">🐾 🐾 🐾</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ─────────────── ПОЖЕЛАНИЯ ─────────────── -->
+      <section class="section" id="wishes" aria-labelledby="wishes-title">
+        <div class="wrap">
+          <div class="section__head section__head--row">
+            <div>
+              <p class="kicker reveal" data-reveal>02 · пожелания</p>
+              <h2 class="section__title reveal" data-reveal id="wishes-title">
+                Шесть вещей, <em>без которых нельзя</em>
+              </h2>
+            </div>
+            <p class="section__note reveal" data-reveal>
+              Собрали самое важное. Остальное вселенная досыплет сама.
+            </p>
+          </div>
+
+          <ul class="wishes">
+            <li class="wish reveal" data-reveal style="--i: 0">
+              <span class="wish__num" aria-hidden="true">01</span>
+              <span class="wish__emoji" aria-hidden="true">🐶</span>
+              <h3 class="wish__title">Мопсиного счастья</h3>
+              <p class="wish__text">
+                Пусть каждый день начинается с тёплого «доброе утро» и заканчивается
+                объятиями. И чтобы рядом всегда был кто-то, кто смотрит на тебя
+                такими же влюблёнными глазами, как мопс на сосиску.
+              </p>
+            </li>
+            <li class="wish reveal" data-reveal style="--i: 1">
+              <span class="wish__num" aria-hidden="true">02</span>
+              <span class="wish__emoji" aria-hidden="true">☕</span>
+              <h3 class="wish__title">Мягких посадок</h3>
+              <p class="wish__text">
+                Чтобы самолёты приземлялись вовремя, кофе оставался горячим, а планы —
+                только приятными. И побольше дней, когда можно ничего не делать
+                и ни за что не краснеть.
+              </p>
+            </li>
+            <li class="wish reveal" data-reveal style="--i: 2">
+              <span class="wish__num" aria-hidden="true">03</span>
+              <span class="wish__emoji" aria-hidden="true">😂</span>
+              <h3 class="wish__title">Смеха до слёз</h3>
+              <p class="wish__text">
+                Такого, как от мопса, который впервые увидел своё отражение. Пусть
+                поводов для хохота будет больше, чем складок на мопсиной морде.
+              </p>
+            </li>
+            <li class="wish reveal" data-reveal style="--i: 3">
+              <span class="wish__num" aria-hidden="true">04</span>
+              <span class="wish__emoji" aria-hidden="true">🚀</span>
+              <h3 class="wish__title">Смелых желаний</h3>
+              <p class="wish__text">
+                Пусть хватает наглости мечтать по-крупному и терпения идти к этому.
+                Ты справишься — у тебя взгляд человека, который умеет добиваться своего.
+              </p>
+            </li>
+            <li class="wish reveal" data-reveal style="--i: 4">
+              <span class="wish__num" aria-hidden="true">05</span>
+              <span class="wish__emoji" aria-hidden="true">🫶</span>
+              <h3 class="wish__title">Своих людей</h3>
+              <p class="wish__text">
+                Тех, кто любит тебя без условий и не просит быть удобной. И чтобы ты
+                всегда чувствовала: тебя есть за что любить — просто так.
+              </p>
+            </li>
+            <li class="wish reveal" data-reveal style="--i: 5">
+              <span class="wish__num" aria-hidden="true">06</span>
+              <span class="wish__emoji" aria-hidden="true">🐾</span>
+              <h3 class="wish__title">Мопса. Или двух</h3>
+              <p class="wish__text">
+                Даже если пока нет — пусть вселенная запомнит: Ира любит мопсов.
+                Считай это официальной заявкой. С датой, подписью и печатью в виде лапки.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ─────────────── ПОГЛАДИТЬ МОПСА ─────────────── -->
+      <section class="section section--pug" aria-labelledby="pug-title">
+        <div class="wrap pug">
+          <div class="pug__copy">
+            <p class="kicker reveal" data-reveal>03 · интерактив</p>
+            <h2 class="section__title reveal" data-reveal id="pug-title">
+              Погладь мопса — <em>станет легче</em>
+            </h2>
+            <p class="section__sub reveal" data-reveal>
+              Наука подтверждает: один поглаженный мопс равен примерно трём хорошим
+              новостям. Проверим?
+            </p>
+
+            <div class="pet-meter reveal" data-reveal>
+              <div class="pet-meter__row">
+                <span class="pet-meter__label">Поглажено</span>
+                <span class="pet-meter__value" id="petCount">0</span>
+              </div>
+              <div class="pet-meter__bar">
+                <span class="pet-meter__fill" id="petFill"></span>
+              </div>
+              <p class="pet-meter__hint" id="petHint">Мопс ждёт. Он очень терпеливый.</p>
+            </div>
+
+            <div class="hero__cta reveal" data-reveal>
+              <button class="btn btn--primary" type="button" id="petBtn">
+                <span>Погладить мопса</span>
+                <span aria-hidden="true">🐾</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="pug__art reveal" data-reveal>
+            <div class="pug__ring" aria-hidden="true"></div>
+            <img
+              id="pugImg"
+              class="pug__img"
+              src="./assets/img/pug-crown.svg"
+              alt="Мопс в праздничной короне"
+              width="1024"
+              height="1024"
+              loading="lazy"
+            />
+            <span class="pug__heart" id="pugHeart" aria-hidden="true">♥</span>
+            <span class="pug__bubble" id="pugBubble" role="status" aria-live="polite">
+              Привет, Ира!
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ─────────────── ТОРТ ─────────────── -->
+      <section class="section section--cake" aria-labelledby="cake-title">
+        <div class="wrap wrap--narrow">
+          <div class="section__head">
+            <p class="kicker reveal" data-reveal>04 · ритуал</p>
+            <h2 class="section__title reveal" data-reveal id="cake-title">
+              Задуй свечи и <em>загадай желание</em>
+            </h2>
+            <p class="section__sub reveal" data-reveal>
+              Желание озвучивать не нужно. Мопсы всё слышат.
+            </p>
+          </div>
+
+          <div class="cake-stage reveal" data-reveal>
+            <div class="cake" id="cake">
+              <img class="cake__img" src="./assets/img/cake.svg" alt="" aria-hidden="true" width="400" height="340" />
+              <div class="cake__candles" id="candles"></div>
+              <div class="cake__smoke" id="cakeSmoke" aria-hidden="true"></div>
+            </div>
+
+            <div class="cake__panel">
+              <p class="cake__status" id="cakeStatus" role="status" aria-live="polite">
+                Пять свечей. Пять попыток. Можно сдувать по одной.
+              </p>
+              <button class="btn btn--soft" type="button" id="blowBtn">
+                <span>Задуть все сразу</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="cake__wish" id="cakeWish" hidden>
+            <span class="cake__wish-glow" aria-hidden="true"></span>
+            <p class="cake__wish-title">Желание принято ✨</p>
+            <p class="cake__wish-text">
+              Теперь оно обязательно сбудется — мопсы подтвердили лично.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ─────────────── ФИНАЛ ─────────────── -->
+      <section class="finale" aria-labelledby="finale-title">
+        <div class="finale__paws" aria-hidden="true"></div>
+        <div class="wrap wrap--narrow finale__inner">
+          <p class="kicker kicker--light reveal" data-reveal>05 · и всё-таки</p>
+          <h2 class="finale__title reveal" data-reveal id="finale-title">
+            Ира,<br />
+            с днём рождения!
+          </h2>
+          <p class="finale__text reveal" data-reveal>
+            Пусть всё хорошее случится уже в этом году. А мы поможем — с тортом,
+            поздравлениями и мопсами наготове.
+          </p>
+          <div class="finale__cta reveal" data-reveal>
+            <button class="btn btn--light" type="button" id="moreConfetti">
+              <span>Ещё конфетти</span>
+              <span aria-hidden="true">✨</span>
+            </button>
+            <button class="btn btn--outline-light" type="button" id="shareBtn">
+              <span>Поделиться открыткой</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path class="stroke" d="M12 16V4m0 0L7 9m5-5 5 5M5 15v4a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-4" /></svg>
+            </button>
+          </div>
+          <div class="finale__stamp reveal" data-reveal>
+            <img src="./assets/img/pug-bouquet.svg" alt="" loading="lazy" />
+            <span>доставлено с любовью</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Сделано с нежностью, сахарной пудрой и любовью к мопсам.</p>
+      <button class="footer__paw" type="button" id="secretPaw" aria-label="Секретная лапка">
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+          <ellipse cx="9.4" cy="10.4" rx="3.1" ry="3.9" />
+          <ellipse cx="15.6" cy="6.9" rx="3.2" ry="4.2" />
+          <ellipse cx="22.2" cy="10" rx="3.1" ry="3.9" />
+          <path d="M16.1 13.2c4.6 0 8.4 3.7 8.4 8.3 0 3.6-2.7 5.5-6.2 5.5-1.1 0-1.9-.3-2.2-.3s-1.1.3-2.2.3c-3.5 0-6.2-1.9-6.2-5.5 0-4.6 3.8-8.3 8.4-8.3Z" />
+        </svg>
+      </button>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="./assets/js/app.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 340" role="img" aria-label="Праздничный торт с клубникой">
+  <defs>
+    <linearGradient id="tierLow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6b79c" />
+      <stop offset="1" stop-color="#e8896f" />
+    </linearGradient>
+    <linearGradient id="tierTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe4d2" />
+      <stop offset="1" stop-color="#f8c1a6" />
+    </linearGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffaf4" />
+      <stop offset="1" stop-color="#ffeade" />
+    </linearGradient>
+  </defs>
+
+  <!-- shadow under plate -->
+  <ellipse cx="200" cy="330" rx="186" ry="10" fill="#e3c7ae" opacity=".55" />
+
+  <!-- plate -->
+  <ellipse cx="200" cy="316" rx="180" ry="20" fill="#f7e8d9" stroke="#3a2f2b" stroke-width="6" />
+
+  <!-- ===== bottom tier ===== -->
+  <path d="M52 214 h296 v80 q0 16 -16 16 H68 q-16 0 -16 -16 Z"
+        fill="url(#tierLow)" stroke="#3a2f2b" stroke-width="7" stroke-linejoin="round" />
+
+  <!-- bottom drips -->
+  <path d="M52 214 v10 q0 22 13 6 q8 -14 18 2 q8 18 18 0 q8 -18 18 0 q8 18 18 0 q8 -18 18 0 q8 18 18 0 q8 -18 18 0 q8 18 18 0 q8 -18 18 0 q8 18 18 0 q8 -18 18 0 q8 18 18 0 q8 -18 18 0 q8 18 18 2 q13 16 13 -6 v-10 Z"
+        fill="url(#cream)" />
+  <path d="M52 214 v10 q0 22 13 6 q8 -14 18 2 q8 18 18 0 q8 -18 18 0 q8 18 18 0 q8 -18 18 0 q8 18 18 0 q8 -18 18 0 q8 18 18 0 q8 -18 18 0 q8 18 18 0 q8 -18 18 0 q8 18 18 0 q8 -18 18 0 q8 18 18 2 q13 16 13 -6 v-10"
+        fill="none" stroke="#3a2f2b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="200" cy="214" rx="148" ry="17" fill="url(#cream)" stroke="#3a2f2b" stroke-width="7" />
+
+  <!-- ===== top tier ===== -->
+  <path d="M92 140 h216 v62 q0 14 -14 14 H106 q-14 0 -14 -14 Z"
+        fill="url(#tierTop)" stroke="#3a2f2b" stroke-width="7" stroke-linejoin="round" />
+
+  <path d="M92 140 v9 q0 18 11 5 q7 -12 15 2 q7 15 15 0 q7 -15 15 0 q7 15 15 0 q7 -15 15 0 q7 15 15 0 q7 -15 15 0 q7 15 15 0 q7 -15 15 0 q7 15 15 0 q7 -15 15 0 q7 15 15 2 q11 13 11 -5 v-9 Z"
+        fill="url(#cream)" />
+  <path d="M92 140 v9 q0 18 11 5 q7 -12 15 2 q7 15 15 0 q7 -15 15 0 q7 15 15 0 q7 -15 15 0 q7 15 15 0 q7 -15 15 0 q7 15 15 0 q7 -15 15 0 q7 15 15 0 q7 -15 15 0 q7 15 15 2 q11 13 11 -5 v-9"
+        fill="none" stroke="#3a2f2b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+  <ellipse cx="200" cy="140" rx="108" ry="15" fill="url(#cream)" stroke="#3a2f2b" stroke-width="7" />
+
+  <!-- berries on the top tier -->
+  <g stroke="#3a2f2b" stroke-width="5">
+    <path d="M150 133 q10 -14 20 0 q-3 12 -10 12 q-7 0 -10 -12 Z" fill="#d9483f" />
+    <path d="M250 133 q10 -14 20 0 q-3 12 -10 12 q-7 0 -10 -12 Z" fill="#d9483f" />
+    <path d="M200 126 q8 -12 16 0 q-2 10 -8 10 q-6 0 -8 -10 Z" fill="#e2584d" />
+  </g>
+  <g fill="#8fa88b">
+    <path d="M160 126 l-6 -8 l8 2 l-2 -8 l6 6 z" />
+    <path d="M260 126 l-6 -8 l8 2 l-2 -8 l6 6 z" />
+    <path d="M208 119 l-5 -7 l7 2 l-2 -7 l5 5 z" />
+  </g>
+
+  <!-- berries on the bottom tier -->
+  <g stroke="#3a2f2b" stroke-width="5">
+    <path d="M84 208 q9 -12 18 0 q-3 11 -9 11 q-6 0 -9 -11 Z" fill="#d9483f" />
+    <path d="M298 208 q9 -12 18 0 q-3 11 -9 11 q-6 0 -9 -11 Z" fill="#d9483f" />
+  </g>
+  <g fill="#8fa88b">
+    <path d="M93 202 l-5 -7 l7 2 l-2 -7 l5 5 z" />
+    <path d="M307 202 l-5 -7 l7 2 l-2 -7 l5 5 z" />
+  </g>
+
+  <!-- sprinkles -->
+  <g stroke-linecap="round" stroke-width="5">
+    <path d="M120 258 l10 -6" stroke="#e5a83b" />
+    <path d="M168 280 l10 -5" stroke="#e5a83b" />
+    <path d="M232 262 l10 -6" stroke="#e5a83b" />
+    <path d="M282 278 l10 -5" stroke="#e5a83b" />
+    <path d="M144 240 l9 -6" stroke="#8fa88b" />
+    <path d="M256 244 l9 -6" stroke="#8fa88b" />
+  </g>
+</svg>

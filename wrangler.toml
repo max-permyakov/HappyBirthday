@@ -1,0 +1,8 @@
+# Конфигурация Cloudflare Pages (config-as-code).
+# Сборка не нужна: public/ — готовый статический сайт.
+# Локально: npx wrangler pages dev public
+# Деплой:   npx wrangler pages deploy public --project-name happy-birthday-ira
+
+name = "happy-birthday-ira"
+pages_build_output_dir = "public"
+compatibility_date = "2026-01-01"

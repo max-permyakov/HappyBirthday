@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 660" role="img" aria-label="Два мопса в праздничных колпаках у торта">
+  <defs>
+    <radialGradient id="balloon" cx="35%" cy="30%" r="70%">
+      <stop offset="0" stop-color="#ffa48f" />
+      <stop offset="1" stop-color="#dc5c50" />
+    </radialGradient>
+    <linearGradient id="cakeBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8c2a8" />
+      <stop offset="1" stop-color="#e88f75" />
+    </linearGradient>
+    <linearGradient id="frosting" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffaf3" />
+      <stop offset="1" stop-color="#ffe4d0" />
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="320" cy="624" rx="210" ry="24" fill="#eccfb6" opacity=".5" />
+
+  <!-- confetti -->
+  <g opacity=".85">
+    <rect x="70" y="88" width="16" height="9" rx="4.5" fill="#e5a83b" transform="rotate(-24 78 92)" />
+    <rect x="520" y="146" width="18" height="10" rx="5" fill="#8fa88b" transform="rotate(18 529 151)" />
+    <rect x="104" y="472" width="15" height="8" rx="4" fill="#f5a08e" transform="rotate(32 111 476)" />
+    <rect x="536" y="468" width="17" height="9" rx="4.5" fill="#e5a83b" transform="rotate(-14 544 472)" />
+    <rect x="300" y="70" width="13" height="7" rx="3.5" fill="#8fa88b" transform="rotate(48 306 73)" />
+    <circle cx="56" cy="292" r="6" fill="#e9695b" />
+    <circle cx="592" cy="336" r="7" fill="#e5a83b" />
+    <circle cx="140" cy="188" r="5" fill="#8fa88b" />
+    <circle cx="500" cy="60" r="6" fill="#e9695b" />
+    <circle cx="246" cy="120" r="4.5" fill="#e5a83b" />
+    <circle cx="386" cy="108" r="4" fill="#e9695b" />
+  </g>
+
+  <!-- balloon -->
+  <g>
+    <path d="M556 124 C 540 190 570 240 548 302" stroke="#c9a98f" stroke-width="3" fill="none" stroke-linecap="round" />
+    <ellipse cx="556" cy="92" rx="43" ry="49" fill="url(#balloon)" />
+    <path d="M544 137 l12 16 12 -16 z" fill="#dc5c50" />
+    <ellipse cx="540" cy="76" rx="11" ry="15" fill="#fff0e8" opacity=".45" transform="rotate(-20 540 76)" />
+  </g>
+
+  <!-- ================= LEFT PUG ================= -->
+  <g transform="translate(170 250)">
+    <!-- body -->
+    <g>
+      <path d="M-84 150 C-84 66 -50 34 0 34 C50 34 84 66 84 150 L84 196 Q84 222 58 222 L-58 222 Q-84 222 -84 196 Z"
+            fill="#e7c09a" stroke="#3a2f2b" stroke-width="7" stroke-linejoin="round" />
+      <!-- chest tuft -->
+      <path d="M-34 74 q34 22 68 0" fill="none" stroke="#d3a877" stroke-width="6" stroke-linecap="round" />
+      <!-- front paws -->
+      <g fill="#f0cdaa" stroke="#3a2f2b" stroke-width="6">
+        <ellipse cx="-46" cy="208" rx="30" ry="19" />
+        <ellipse cx="46" cy="208" rx="30" ry="19" />
+      </g>
+      <g stroke="#3a2f2b" stroke-width="4" stroke-linecap="round">
+        <path d="M-58 202 v-8 M-46 200 v-9 M-34 202 v-8" />
+        <path d="M34 202 v-8 M46 200 v-9 M58 202 v-8" />
+      </g>
+      <!-- collar -->
+      <path d="M-62 46 q62 32 124 0 l-9 26 q-53 26 -106 0 Z" fill="#d14b45" stroke="#3a2f2b" stroke-width="6" stroke-linejoin="round" />
+      <circle cx="0" cy="76" r="12" fill="#e5a83b" stroke="#3a2f2b" stroke-width="5" />
+      <circle cx="0" cy="76" r="4" fill="#fff3d6" />
+    </g>
+
+    <!-- ears -->
+    <g fill="#8c6a52" stroke="#3a2f2b" stroke-width="7" stroke-linejoin="round">
+      <path d="M-50 -58 C-74 -90 -108 -82 -101 -54 C-95 -32 -73 -20 -54 -25 Z" />
+      <path d="M50 -58 C74 -90 108 -82 101 -54 C95 -32 73 -20 54 -25 Z" />
+    </g>
+
+    <!-- head -->
+    <ellipse cy="0" rx="94" ry="89" fill="#e7c09a" stroke="#3a2f2b" stroke-width="7" />
+
+    <path d="M-15 -50 q15 -11 30 0" fill="none" stroke="#c1946d" stroke-width="5" stroke-linecap="round" />
+    <path d="M-28 4 q11 -8 22 -3" fill="none" stroke="#c1946d" stroke-width="5" stroke-linecap="round" />
+    <path d="M6 1 q11 -5 22 3" fill="none" stroke="#c1946d" stroke-width="5" stroke-linecap="round" />
+
+    <ellipse cy="30" rx="49" ry="40" fill="#6d5548" />
+    <ellipse cy="51" rx="24" ry="13" fill="#8a6c5b" />
+
+    <g fill="#2a2320">
+      <circle cx="-35" cy="-22" r="15" />
+      <circle cx="35" cy="-22" r="15" />
+    </g>
+    <circle cx="-31" cy="-27" r="5" fill="#fff8ef" />
+    <circle cx="39" cy="-27" r="5" fill="#fff8ef" />
+    <path d="M-51 -37 q-8 -8 -15 -4" fill="none" stroke="#3a2f2b" stroke-width="4" stroke-linecap="round" />
+    <path d="M51 -37 q8 -8 15 -4" fill="none" stroke="#3a2f2b" stroke-width="4" stroke-linecap="round" />
+
+    <ellipse cx="-65" cy="23" rx="14" ry="8" fill="#e9927f" opacity=".45" />
+    <ellipse cx="65" cy="23" rx="14" ry="8" fill="#e9927f" opacity=".45" />
+
+    <path d="M-17 13 C-9 7 9 7 17 13 C17 25 8 32 0 32 C-8 32 -17 25 -17 13 Z" fill="#2a2320" />
+    <path d="M0 32 v7" stroke="#f3dcc2" stroke-width="5" stroke-linecap="round" />
+    <path d="M0 39 q-12 11 -23 2 M0 39 q12 11 23 2" fill="none" stroke="#f3dcc2" stroke-width="5" stroke-linecap="round" />
+    <path d="M-8 43 q8 12 16 0" fill="#ef8f8a" />
+
+    <!-- party hat -->
+    <g transform="translate(0 -86)">
+      <path d="M-42 0 L0 -78 L42 0 Z" fill="#e9695b" stroke="#3a2f2b" stroke-width="7" stroke-linejoin="round" />
+      <path d="M-31 -16 L14 -16 M-21 -36 L24 -36" stroke="#fff7ee" stroke-width="8" stroke-linecap="round" />
+      <circle cx="0" cy="-82" r="12" fill="#fff7ee" stroke="#3a2f2b" stroke-width="6" />
+      <rect x="-48" y="-8" width="96" height="15" rx="7.5" fill="#ffd7b8" stroke="#3a2f2b" stroke-width="6" />
+    </g>
+  </g>
+
+  <!-- ================= RIGHT PUG ================= -->
+  <g transform="translate(460 262)">
+    <!-- body -->
+    <g>
+      <path d="M-79 142 C-79 62 -47 32 0 32 C47 32 79 62 79 142 L79 186 Q79 212 54 212 L-54 212 Q-79 212 -79 186 Z"
+            fill="#5e5049" stroke="#332b27" stroke-width="7" stroke-linejoin="round" />
+      <path d="M-31 70 q31 21 62 0" fill="none" stroke="#7d6a61" stroke-width="6" stroke-linecap="round" />
+      <g fill="#6d5d55" stroke="#332b27" stroke-width="6">
+        <ellipse cx="-43" cy="198" rx="28" ry="18" />
+        <ellipse cx="43" cy="198" rx="28" ry="18" />
+      </g>
+      <g stroke="#332b27" stroke-width="4" stroke-linecap="round">
+        <path d="M-54 192 v-8 M-43 190 v-9 M-32 192 v-8" />
+        <path d="M32 192 v-8 M43 190 v-9 M54 192 v-8" />
+      </g>
+      <path d="M-58 44 q58 30 116 0 l-8 24 q-50 25 -100 0 Z" fill="#e5a83b" stroke="#332b27" stroke-width="6" stroke-linejoin="round" />
+      <circle cx="0" cy="72" r="11" fill="#fff7ee" stroke="#332b27" stroke-width="5" />
+    </g>
+
+    <!-- ears -->
+    <g fill="#463a34" stroke="#332b27" stroke-width="7" stroke-linejoin="round">
+      <path d="M-47 -55 C-70 -86 -102 -78 -96 -51 C-90 -30 -69 -19 -51 -23 Z" />
+      <path d="M47 -55 C70 -86 102 -78 96 -51 C90 -30 69 -19 51 -23 Z" />
+    </g>
+
+    <!-- head -->
+    <ellipse cy="0" rx="89" ry="85" fill="#5e5049" stroke="#332b27" stroke-width="7" />
+
+    <path d="M-14 -48 q14 -10 28 0" fill="none" stroke="#7d6a61" stroke-width="5" stroke-linecap="round" />
+    <path d="M-26 4 q10 -8 21 -3" fill="none" stroke="#7d6a61" stroke-width="5" stroke-linecap="round" />
+    <path d="M5 1 q11 -5 21 3" fill="none" stroke="#7d6a61" stroke-width="5" stroke-linecap="round" />
+
+    <ellipse cy="28" rx="46" ry="38" fill="#3a2f2b" />
+    <ellipse cy="48" rx="23" ry="12" fill="#4c3f38" />
+
+    <g fill="#1d1816">
+      <circle cx="-33" cy="-21" r="14" />
+      <circle cx="33" cy="-21" r="14" />
+    </g>
+    <circle cx="-29" cy="-26" r="4.7" fill="#fff8ef" />
+    <circle cx="37" cy="-26" r="4.7" fill="#fff8ef" />
+
+    <ellipse cx="-62" cy="21" rx="13" ry="8" fill="#b5765f" opacity=".35" />
+    <ellipse cx="62" cy="21" rx="13" ry="8" fill="#b5765f" opacity=".35" />
+
+    <path d="M-16 12 C-8 6 8 6 16 12 C16 24 7 31 0 31 C-7 31 -16 24 -16 12 Z" fill="#171312" />
+    <path d="M0 31 v6" stroke="#e8d3bd" stroke-width="5" stroke-linecap="round" />
+    <path d="M0 37 q-11 10 -22 2 M0 37 q11 10 22 2" fill="none" stroke="#e8d3bd" stroke-width="5" stroke-linecap="round" />
+    <path d="M-7 41 q7 11 14 0" fill="#ef8f8a" />
+
+    <!-- party hat -->
+    <g transform="translate(0 -82)">
+      <path d="M-40 0 L0 -74 L40 0 Z" fill="#8fa88b" stroke="#332b27" stroke-width="7" stroke-linejoin="round" />
+      <path d="M-29 -15 L13 -15 M-20 -34 L23 -34" stroke="#fff7ee" stroke-width="8" stroke-linecap="round" />
+      <circle cx="0" cy="-78" r="11" fill="#e5a83b" stroke="#332b27" stroke-width="6" />
+      <rect x="-46" y="-8" width="92" height="15" rx="7.5" fill="#ffe0cb" stroke="#332b27" stroke-width="6" />
+    </g>
+  </g>
+
+  <!-- ================= CAKE ================= -->
+  <g transform="translate(320 0)">
+    <ellipse cx="0" cy="614" rx="178" ry="23" fill="#e4cdb7" />
+    <ellipse cx="0" cy="606" rx="178" ry="23" fill="#f6e6d6" stroke="#3a2f2b" stroke-width="6" />
+
+    <!-- bottom tier -->
+    <path d="M-132 486 h264 v108 q0 20 -20 20 H-112 q-20 0 -20 -20 Z"
+          fill="url(#cakeBody)" stroke="#3a2f2b" stroke-width="7" stroke-linejoin="round" />
+    <path d="M-132 532 h264" stroke="#d97f66" stroke-width="6" stroke-linecap="round" opacity=".5" />
+
+    <!-- drips -->
+    <path d="M-132 486 v16 q0 26 15 5 q9 -19 21 2 q9 21 21 0 q9 -21 21 0 q9 21 21 0 q9 -21 21 0 q9 21 21 0 q9 -21 21 2 q15 21 15 -5 v-16 Z"
+          fill="url(#frosting)" />
+    <path d="M-132 486 v16 q0 26 15 5 q9 -19 21 2 q9 21 21 0 q9 -21 21 0 q9 21 21 0 q9 -21 21 0 q9 21 21 0 q9 -21 21 2 q15 21 15 -5 v-16"
+          fill="none" stroke="#3a2f2b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+    <ellipse cy="486" rx="132" ry="20" fill="url(#frosting)" stroke="#3a2f2b" stroke-width="7" />
+
+    <!-- berries & crumbs -->
+    <g fill="#c9453f" stroke="#3a2f2b" stroke-width="5">
+      <circle cx="-66" cy="478" r="10" />
+      <circle cx="62" cy="474" r="11" />
+      <circle cx="2" cy="466" r="9" />
+    </g>
+    <g fill="#e5a83b">
+      <circle cx="-34" cy="500" r="5" />
+      <circle cx="36" cy="504" r="5" />
+      <circle cx="90" cy="518" r="5" />
+      <circle cx="-92" cy="530" r="5" />
+    </g>
+
+    <!-- candle -->
+    <g>
+      <rect x="-8" y="398" width="16" height="82" rx="6" fill="#fff7ee" stroke="#3a2f2b" stroke-width="5" />
+      <path d="M-8 414 l16 -12 M-8 438 l16 -12" stroke="#ef8f8a" stroke-width="7" stroke-linecap="round" />
+      <path d="M0 390 C -12 378 -10 358 0 350 C 10 360 12 378 0 390 Z" fill="#ffc94d" stroke="#3a2f2b" stroke-width="5" stroke-linejoin="round" />
+      <path d="M0 384 C -5 376 -4 366 0 362 C 4 368 5 376 0 384 Z" fill="#fff4c9" />
+    </g>
+
+    <!-- paws on the cake edge -->
+    <g fill="#e7c09a" stroke="#3a2f2b" stroke-width="6">
+      <ellipse cx="-96" cy="480" rx="26" ry="18" />
+      <ellipse cx="96" cy="476" rx="26" ry="18" />
+    </g>
+    <g stroke="#3a2f2b" stroke-width="4" stroke-linecap="round">
+      <path d="M-106 473 v-8 M-96 471 v-9 M-86 473 v-8" />
+      <path d="M86 469 v-8 M96 467 v-9 M106 469 v-8" />
+    </g>
+  </g>
+</svg>

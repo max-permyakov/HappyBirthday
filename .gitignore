@@ -1,0 +1,9 @@
+# локальные артефакты
+node_modules/
+.wrangler/
+.dev.vars
+
+# служебное
+.DS_Store
+Thumbs.db
+desktop.ini
