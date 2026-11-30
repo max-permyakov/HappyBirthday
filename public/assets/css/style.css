@@ -892,6 +892,36 @@ svg .stroke {
   color: var(--coral);
   opacity: 0.8;
 }
+.letter__more {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 18px auto 0;
+  padding: 8px 16px;
+  width: fit-content;
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-size: 9px;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--ink-soft);
+  opacity: 0.85;
+  transition: color 0.25s, opacity 0.25s, background 0.25s;
+}
+.letter__more:hover,
+.letter__more:focus-visible {
+  color: var(--coral-deep);
+  opacity: 1;
+  background: rgba(255, 255, 255, 0.7);
+}
+.letter__more svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  color: currentColor;
+  animation: nudge 2.2s ease-in-out infinite;
+}
 
 /* ---------- wishes ---------- */
 .wishes {

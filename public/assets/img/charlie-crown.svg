@@ -78,14 +78,14 @@
 
   <!-- head group -->
   <g>
-    <!-- bat ears -->
-    <g transform="translate(180 150)">
-      <ellipse rx="32" ry="62" transform="rotate(-20)" fill="#3b3532" stroke="#241f1d" stroke-width="8" />
-      <ellipse rx="18" ry="46" transform="rotate(-20)" fill="#d9a89c" />
+    <!-- bat ears: широкие, округлые сверху, посажены по сторонам головы -->
+    <g fill="#3b3532" stroke="#241f1d" stroke-width="8" stroke-linejoin="round">
+      <path d="M154 196 C136 150 136 112 152 96 C162 86 180 87 188 98 C204 120 224 150 240 180 Z" />
+      <path d="M406 196 C424 150 424 112 408 96 C398 86 380 87 372 98 C356 120 336 150 320 180 Z" />
     </g>
-    <g transform="translate(380 150)">
-      <ellipse rx="32" ry="62" transform="rotate(20)" fill="#3b3532" stroke="#241f1d" stroke-width="8" />
-      <ellipse rx="18" ry="46" transform="rotate(20)" fill="#d9a89c" />
+    <g fill="#d9a89c" stroke="none">
+      <path d="M167 182 C154 148 154 118 164 106 C171 99 181 100 186 108 C199 126 214 150 226 170 Z" />
+      <path d="M393 182 C406 148 406 118 396 106 C389 99 379 100 374 108 C361 126 346 150 334 170 Z" />
     </g>
 
     <path d="M280 122 C356 122 402 166 402 234 C402 306 356 350 280 350 C204 350 158 306 158 234 C158 166 204 122 280 122 Z"

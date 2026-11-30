@@ -85,14 +85,14 @@
 
   <!-- head -->
   <g>
-    <!-- bat ears -->
-    <g transform="translate(176 176)">
-      <ellipse rx="32" ry="62" transform="rotate(-20)" fill="#3b3532" stroke="#241f1d" stroke-width="8" />
-      <ellipse rx="18" ry="46" transform="rotate(-20)" fill="#d9a89c" />
+    <!-- bat ears: широкие, округлые сверху, посажены по сторонам головы -->
+    <g fill="#3b3532" stroke="#241f1d" stroke-width="8" stroke-linejoin="round">
+      <path d="M150 202 C132 156 132 118 148 102 C158 92 176 93 184 104 C200 126 220 156 236 186 Z" />
+      <path d="M402 202 C420 156 420 118 404 102 C394 92 376 93 368 104 C352 126 332 156 316 186 Z" />
     </g>
-    <g transform="translate(376 176)">
-      <ellipse rx="32" ry="62" transform="rotate(20)" fill="#3b3532" stroke="#241f1d" stroke-width="8" />
-      <ellipse rx="18" ry="46" transform="rotate(20)" fill="#d9a89c" />
+    <g fill="#d9a89c" stroke="none">
+      <path d="M163 188 C150 154 150 124 160 112 C167 105 177 106 182 114 C195 132 210 156 222 176 Z" />
+      <path d="M389 188 C402 154 402 124 392 112 C385 105 375 106 370 114 C357 132 342 156 330 176 Z" />
     </g>
 
     <path d="M276 128 C352 128 398 172 398 240 C398 312 352 356 276 356 C200 356 154 312 154 240 C154 172 200 128 276 128 Z"
